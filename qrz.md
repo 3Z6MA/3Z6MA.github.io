@@ -15,13 +15,13 @@ My HF setup at home about **~100 Watts**:
 
 ---
 <details>
-    <summary>Click to open <b>SOTA</b> stats</summary>
+    <summary>Click to expand <b>SOTA</b> stats</summary>
     <iframe frameborder="0" id="SOTA" name="SOTA Activations" scrolling="yes" src="https://neon1.net/sota/myact/?c=3Z6MA&amp;l=20&amp;w=1&amp;p=1&amp;t=1" width="640" height="350"></iframe>
 </details>
 
 ---
 <details>
-    <summary>Click to open <b>POTA</b> stats</summary>
+    <summary>Click to expand <b>POTA</b> stats</summary>
     <iframe frameborder="0" id="POTA" name="POTA Activations" scrolling="yes" src="https://pota-stats.wd4dan.net/?3Z6MA" width="720" height="1230"></iframe>
 </details>
 
@@ -30,25 +30,25 @@ My HF setup at home about **~100 Watts**:
 
 ---
 <details>
-    <summary>Click to open <b>3Z6MA/P</b> logbook's latest contacts</summary>
+    <summary>Click to expand <b>3Z6MA/P</b> logbook's latest contacts</summary>
     <iframe id="lb_summary" align="top" frameborder="0" height="550" scrolling="yes" src="https://logbook.qrz.com/lbstat/3Z6MA_P" style="width: 100%; max-width: 1200px"></iframe>
 </details>
 
 ---
 <details>
-    <summary>Click to open <b>DL/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
+    <summary>Click to expand <b>DL/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
     <iframe id="lb_summary" align="top" frameborder="0" height="550" scrolling="yes" src="https://logbook.qrz.com/lbstat/DL_3Z6MA" style="width: 100%; max-width: 1200px"></iframe>
 </details>
 
 ---
 <details>
-    <summary>Click to open <b>HB9/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
+    <summary>Click to expand <b>HB9/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
     <iframe id="lb_summary" align="top" frameborder="0" height="550" scrolling="yes" src="https://logbook.qrz.com/lbstat/HB9_3Z6MA" style="width: 100%; max-width: 1200px"></iframe>
 </details>
 
 ---
 <details>
-    <summary>Click to open <b>PA/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
+    <summary>Click to expand <b>PA/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
     <iframe id="lb_summary" align="top" frameborder="0" height="550" scrolling="yes" src="https://logbook.qrz.com/lbstat/PA_3Z6MA" style="width: 100%; max-width: 1200px"></iframe>
 </details>
 
