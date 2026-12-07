@@ -3,12 +3,13 @@ layout: null
 ---
 <div style="display: flex; align-items: center; gap: 20px;">
 
-  <div style="flex: 1;">
+  <div style="flex: 1;white-space: pre-line;">
     <p>Hello! I'm new to amateur radio and got my license in May 2025. Excited to learn and connect with others along the way!
-
+    
 Please, if you work my station when portable, log it with /P.
-
-Thanks for stopping by. Hope to catch you on the air! 73 de 3Z6MA</p>
+      
+Thanks for stopping by. Hope to catch you on the air! 73 de 3Z6MA
+    </p>
   </div>
 
   <div style="flex: 1;">
