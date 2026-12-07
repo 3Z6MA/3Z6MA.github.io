@@ -26,7 +26,7 @@ My HF setup at home about **~100 Watts**:
 
 ---
 
-<iframe src="https://aprs.world/embed/station/3Z6MA-7?theme=dark" title="3Z6MA-7 on APRS World" width="480" height="320" style="border:0;border-radius:8px;max-width:100%" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://aprs.world/embed/station/3Z6MA-7?theme=dark" title="3Z6MA-7 on APRS World" width="480" height="320" style="border:0;border-radius:8px;max-width:100%" loading="lazy"></iframe>
 
 ---
 <details>
