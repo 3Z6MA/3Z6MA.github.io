@@ -1,27 +1,22 @@
 ---
 layout: null
 ---
-<div style="display: flex; align-items: center; gap: 0px;">
-  <div style="flex: 1;white-space: pre-line;">
-    <p>Hello! I'm new to amateur radio and got my license in May 2025. Excited to learn and connect with others along the way!
-    
+Hello! I'm new to amateur radio and got my license in May 2025. Excited to learn and connect with others along the way!
+
 Please, if you work my station when portable, log it with /P.
-      
+
 Thanks for stopping by. Hope to catch you on the air! 73 de 3Z6MA
-    </p>
-  </div>
-
-  <div style="flex: 1;text-align: center;">
-      <a href="https://aprs.world/station/3Z6MA-7"><img src="https://api.aprs.world/badge/3Z6MA-7.svg?theme=dark" alt="3Z6MA-7 on APRS World" width="320" height="84"></a>
-  </div>
-
-</div>
 
 ---
 My HF setup at home about **~100 Watts**:
 
  - Radio: **Yaesu FT-857**
  - Antenna: **DIY &lambda;/4 ground plane, 20m band**
+
+---
+My location when portable(<b>/P</b>):
+
+<a href="https://aprs.world/station/3Z6MA-7"><img src="https://api.aprs.world/badge/3Z6MA-7.svg?theme=dark" alt="3Z6MA-7 on APRS World" width="320" height="84"></a>
 
 ---
 <details>
