@@ -1,8 +1,7 @@
 ---
 layout: null
 ---
-<div style="display: flex; align-items: center; gap: 20px;">
-
+<div style="display: flex; align-items: center; gap: 0px;">
   <div style="flex: 1;white-space: pre-line;">
     <p>Hello! I'm new to amateur radio and got my license in May 2025. Excited to learn and connect with others along the way!
     
