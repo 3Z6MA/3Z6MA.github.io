@@ -12,9 +12,7 @@ Thanks for stopping by. Hope to catch you on the air! 73 de 3Z6MA</p>
   </div>
 
   <div style="flex: 1;">
-    <div style="background: #e0e0e0; padding: 20px; border-radius: 8px;">
       <a href="https://aprs.world/station/3Z6MA-7"><img src="https://api.aprs.world/badge/3Z6MA-7.svg?theme=dark" alt="3Z6MA-7 on APRS World" width="320" height="84"></a>
-    </div>
   </div>
 
 </div>
