@@ -67,4 +67,4 @@ My location when portable(<b>/P</b>):
 ---
 My amateur radio related 3D projects:
 
-<a href="https://www.printables.com/@Adam3Z6MA_3404601" target="_blank">https://www.printables.com/@Adam3Z6MA_3404601</a>
+<a href="https://www.printables.com/@Adam3Z6MA" target="_blank">https://www.printables.com/@Adam3Z6MA</a>
