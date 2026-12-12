@@ -41,6 +41,12 @@ My location when portable(<b>/P</b>):
 
 ---
 <details>
+    <summary>Click to expand <b>OK/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
+    <iframe id="lb_summary" align="top" frameborder="0" height="550" scrolling="yes" src="https://logbook.qrz.com/lbstat/OK_3Z6MA" style="width: 100%; max-width: 1200px" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</details>
+
+---
+<details>
     <summary>Click to expand <b>DL/3Z6MA</b> (also <b>/P</b>) logbook's latest contacts</summary>
     <iframe id="lb_summary" align="top" frameborder="0" height="550" scrolling="yes" src="https://logbook.qrz.com/lbstat/DL_3Z6MA" style="width: 100%; max-width: 1200px" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </details>
