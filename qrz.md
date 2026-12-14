@@ -21,7 +21,7 @@ My location when portable(<b>/P</b>):
 ---
 <a href="https://3z6ma.github.io/assets/img/okkr008yagi_r.jpg" target="_blank"><img alt="SOTA OK/KR-008" src="https://3z6ma.github.io/assets/img/okkr008yagi_r.jpg" style="height:750px; width:563px" /></a>
 
-Me trying to make use of what's left of a 2m Yagi antenna during SOTA activation on <a href="https://sotl.as/summits/OK/KR-008" target="_blank">OK/KR-008</a>
+Me trying to make use of what's left of <a href="https://www.qrz.com/db/SP0KE" target="_blank">SP0KE</a>'s 2m 5-el Yagi antenna during SOTA activation on <a href="https://sotl.as/summits/OK/KR-008" target="_blank">OK/KR-008</a>
 
 ---
 <details>
