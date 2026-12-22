@@ -13,6 +13,7 @@ Lubię też aktywacje SOTA multi-operator w gronie moich radiowych kolegów:
 - <a href="https://www.qrz.com/db/SP6SD" target="_blank"><b>SP6SD</b></a>
 - <a href="https://www.qrz.com/db/SP6AST" target="_blank"><b>SP6AST</b></a>
 
+<br/><br/>
 Szczególne podziękowania dla wszystkich łowców SOTA/POTA! Dzięki Wam każda aktywacja to świetna zabawa!
 
 Dzięki za odwiedziny i do usłyszenia na pasmach! 73 de 3Z6MA
