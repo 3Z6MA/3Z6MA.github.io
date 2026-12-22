@@ -3,7 +3,7 @@ layout: null
 ---
 <a href="https://3z6ma.github.io/qrz">🇬🇧 English</a>
 
-Cześć! Licencję krótkofalarską zdobyłem w maju 2025 roku. Krótkofalarstwo to dla mnie świetna okazja do nauki, zdobywania nowych doświadczeń i poznawania ciekawych ludzi o podobnych zainteresowaniach.
+Cześć! Radioamatorskie pozwolenie radiowe uzyskałem w maju 2025 roku. Krótkofalarstwo to dla mnie świetna okazja do nauki, zdobywania nowych doświadczeń i poznawania ciekawych ludzi o podobnych zainteresowaniach.
 
 Lubię aktywować szczyty w ramach <a href="https://www.sota.org.uk/Joining-In" target="_blank"><b>SOTA</b></a> i parki w ramach <a href="https://docs.pota.app/" target="_blank"><b>POTA</b></a>, ale również polować na aktywatorów. To świetny sposób na połączenie krótkofalarstwa z przebywaniem na świeżym powietrzu. Lubię wyjść w teren, rozstawić radio, nawiązać kilka łączności i po prostu cieszyć się chwilą.
 
