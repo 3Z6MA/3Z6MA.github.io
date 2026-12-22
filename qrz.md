@@ -1,10 +1,7 @@
 ---
 layout: null
 ---
-<div class="language-switch">
-<a href="https://3z6ma.github.io/qrz_pl">Polski</a>
-<a href="https://3z6ma.github.io/qrz" class="active">English</a>
-</div>
+<a href="https://3z6ma.github.io/qrz_pl">🇵🇱 Polski</a>
 
 Hello! I'm new to amateur radio and got my license in May 2025. Excited to learn and connect with others along the way!
 
