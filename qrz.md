@@ -7,11 +7,17 @@ Hello! I'm new to amateur radio and got my license in May 2025. Excited to learn
 
 I enjoy <a href="https://www.sota.org.uk/Joining-In" target="_blank"><b>SOTA</b></a> and <a href="https://docs.pota.app/" target="_blank"><b>POTA</b></a> activations (and chasing!), combining amateur radio with spending time outdoors. For me, it's all about getting out into nature, setting up the radio, making contacts and enjoying the experience.
 
-Special thanks to my radio companions <a href="https://www.qrz.com/db/SP0KE" target="_blank"><b>SP0KE</b></a> and <a href="https://www.qrz.com/db/SP6LAS" target="_blank"><b>SP6LAS</b></a> for sharing the adventures!
+I also enjoy SOTA multi-operator activations with my radio companions:
+- <a href="https://www.qrz.com/db/SP0KE" target="_blank"><b>SP0KE</b></a>
+- <a href="https://www.qrz.com/db/SP6LAS" target="_blank"><b>SP6LAS</b></a>
+- <a href="https://www.qrz.com/db/SP6SD" target="_blank"><b>SP6SD</b></a>
+- <a href="https://www.qrz.com/db/SP6AST" target="_blank"><b>SP6AST</b></a>
 
-Please, if you work my station when portable, log it with /P.
+A big thank you to all SOTA/POTA chasers! You make every activation possible and enjoyable!
 
 Thanks for stopping by. Hope to catch you on the air! 73 de 3Z6MA
+
+P.S. Please, if you work my station when <b>portable</b>, log it with <b>/P</b>.
 
 ---
 My HF setup at home about **~100 Watts**:
