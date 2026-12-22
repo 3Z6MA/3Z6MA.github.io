@@ -34,7 +34,7 @@ Moja lokalizacja gdy jestem w terenie (<b>/P</b>):
 ---
 <a href="https://3z6ma.github.io/assets/img/okkr008yagi_r.jpg" target="_blank"><img alt="SOTA OK/KR-008" src="https://3z6ma.github.io/assets/img/okkr008yagi_r.jpg" style="height:750px; width:563px" /></a>
 
-Ja, podczas aktywacji SOTA na szczycie <a href="https://sotl.as/summits/OK/KR-008" target="_blank">OK/KR-008</a>, próbujący coś zdziałać ze złamaną 5-elementowom anteną Yagi(pasmo 2m) konstrukcji <a href="https://www.qrz.com/db/SP0KE" target="_blank">SP0KE</a>.
+Ja, podczas aktywacji SOTA na szczycie <a href="https://sotl.as/summits/OK/KR-008" target="_blank">OK/KR-008</a>, próbujący coś zdziałać ze złamaną 5-el. anteną Yagi(pasmo 2m) konstrukcji <a href="https://www.qrz.com/db/SP0KE" target="_blank">SP0KE</a>.
 
 ---
 <details>
