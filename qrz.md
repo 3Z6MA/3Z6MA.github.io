@@ -1,7 +1,16 @@
 ---
 layout: null
 ---
+<div class="language-switch">
+<a href="https://3z6ma.github.io/qrz_pl">Polski</a>
+<a href="https://3z6ma.github.io/qrz" class="active">English</a>
+</div>
+
 Hello! I'm new to amateur radio and got my license in May 2025. Excited to learn and connect with others along the way!
+
+I enjoy <a href="https://www.sota.org.uk/Joining-In" target="_blank"><b>SOTA</b></a> and <a href="https://docs.pota.app/" target="_blank"><b>POTA</b></a> activations (and chasing!), combining amateur radio with spending time outdoors. For me, it's all about getting out into nature, setting up the radio, making contacts and enjoying the experience.
+
+Special thanks to my radio companions <a href="https://www.qrz.com/db/SP0KE" target="_blank"><b>SP0KE</b></a> and <a href="https://www.qrz.com/db/SP6LAS" target="_blank"><b>SP6LAS</b></a> for sharing the adventures!
 
 Please, if you work my station when portable, log it with /P.
 
