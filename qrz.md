@@ -13,6 +13,7 @@ I also enjoy SOTA multi-operator activations with my radio companions:
 - <a href="https://www.qrz.com/db/SP6SD" target="_blank"><b>SP6SD</b></a>
 - <a href="https://www.qrz.com/db/SP6AST" target="_blank"><b>SP6AST</b></a>
 
+<br/><br/>
 A big thank you to all SOTA/POTA chasers! You make every activation possible and enjoyable!
 
 Thanks for stopping by. Hope to catch you on the air! 73 de 3Z6MA
